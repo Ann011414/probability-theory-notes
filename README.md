@@ -6,6 +6,7 @@
 - Probability-Chapt2.pdf
 - Probability-Chapt3.pdf
 - Probability-Chapt4.pdf
+- Probability-Chapt5.pdf
 
 ### 教材
 - 概率论基础-李贤平.pdf
